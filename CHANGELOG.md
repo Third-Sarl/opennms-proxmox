@@ -1,5 +1,8 @@
 # Changelog
 
+## Non publié
+- **Rupture** : Python 3.10 minimum (au lieu de 3.6).
+
 ## 1.0.0 - 2026-12-16
 - Mode `rest` par défaut : envoi de la requisition par l'API REST, puis import.
 - Garde-fou `max_removal_pct` (et option `--force`) contre les suppressions massives.

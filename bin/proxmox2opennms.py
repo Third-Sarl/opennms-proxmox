@@ -13,7 +13,7 @@ Equivalent pour Proxmox du handler vmware:// d'OpenNMS :
 Garde-fous : aucune requisition vide n'est poussee, une chute brutale du nombre de noeuds
 bloque le push (max_removal_pct) et une VM qui perd temporairement son IP garde la derniere connue.
 
-Python 3.6+ - bibliotheque standard uniquement.
+Python 3.10+ - bibliotheque standard uniquement.
 
   proxmox2opennms.py -c /opt/opennms/etc/proxmox2opennms.ini     # synchronise tous les clusters
   proxmox2opennms.py -c ... --dry-run -v                         # affiche le XML, ne pousse rien

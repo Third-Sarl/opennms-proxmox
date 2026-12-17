@@ -11,7 +11,7 @@ Proxmox VE API ──(read-only token)──▶ proxmox2opennms.py ──(REST)�
    VMs / LXC / nodes                     requisition XML                nodes + detectors
 ```
 
-- **No dependencies**: Python 3.6+ standard library only.
+- **No dependencies**: Python 3.10+ standard library only.
 - **Reliable IPs**: taken from the QEMU Guest Agent or LXC interfaces, falling back to cloud-init / `netX` config, then to the last known IP. `lo`, `docker*`, `veth*` and link-local addresses are ignored, and you can restrict the primary IP to your management networks.
 - **Tag-based selection**: only VMs tagged `opennms` are imported. Other Proxmox tags become OpenNMS surveillance categories.
 - **Rich data**: assets (CPU, RAM, description), metadata `requisition:pve-vmid`, `pve-node`, `pve-type`, `pve-pool`, `pve-tags`, and a configurable Minion location per cluster.

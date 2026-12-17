@@ -30,8 +30,8 @@ warn() { printf '\033[1;33m!!\033[0m %s\n' "$*"; }
 [ "$(id -u)" -eq 0 ] || { echo "A lancer en root"; exit 1; }
 [ -d "$ETC" ] || { echo "Introuvable : $ETC (definir OPENNMS_HOME)"; exit 1; }
 id "$OPENNMS_USER" >/dev/null 2>&1 || { echo "Utilisateur $OPENNMS_USER introuvable"; exit 1; }
-python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 6) else 1)' \
-  || { echo "python3 >= 3.6 requis"; exit 1; }
+python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)' \
+  || { echo "python3 >= 3.10 requis"; exit 1; }
 
 info "Script -> $BIN"
 install -o root -g root -m 755 "$HERE/bin/proxmox2opennms.py" "$BIN"

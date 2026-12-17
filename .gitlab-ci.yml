@@ -7,9 +7,9 @@ stages:
     - python -m py_compile bin/proxmox2opennms.py
     - python -m unittest discover -s tests -v
 
-tests:py3.8:
+tests:py3.10:
   extends: .python-tests
-  image: python:3.8-slim
+  image: python:3.10-slim
 
 tests:py3.12:
   extends: .python-tests
